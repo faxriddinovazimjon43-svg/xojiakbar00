@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+.Contact{
+    margin: 0 auto;
+}
+.header{
+  width: 1461px;
+  height: 1048px;
+  background-color: gray;
+  background: url(https://bigpicture.ru/wp-content/uploads/2014/03/rivers05.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+nav{
+   text-align: center;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    
+}
+
+.logo{
+    text-align: center;
+    font-size: 48px;
+    margin: 295px ;
+}
+.full{
+    text-align: center;
+}
+.header2{
+  width: 1461px;
+  height: 989px;
+  background: url(https://data.daryo.uz/media/cache/2015/07/viktoriya-680x453.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+
+
